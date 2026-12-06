@@ -2,7 +2,7 @@
 
 A machine learning project that predicts median house values in California districts using scikit-learn. It covers the full workflow: data exploration, cleaning, a baseline model, a stronger model, hyperparameter tuning, and honest evaluation.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/house-price-prediction/blob/main/house_price_prediction.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pradeep2945/house-price-prediction/blob/main/house_price_prediction.ipynb)
 
 ## Problem
 
